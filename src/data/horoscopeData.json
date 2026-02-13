@@ -1,0 +1,142 @@
+{
+  "daily": {
+    "aries": {
+      "general": "Today brings exciting opportunities for personal growth. Your energy levels are high, making it perfect for tackling challenging tasks.",
+      "love": "Singles may meet someone interesting through social connections. Couples should focus on open communication.",
+      "career": "A breakthrough is possible in your professional life. Stay focused and trust your instincts.",
+      "health": "Excellent day for physical activities. Consider starting a new fitness routine.",
+      "lucky_number": 7,
+      "lucky_color": "Red"
+    },
+    "taurus": {
+      "general": "Financial matters require your attention today. A practical approach will yield positive results.",
+      "love": "Romance blooms in unexpected places. Keep an open heart and mind.",
+      "career": "Patience and persistence will pay off. Avoid rushing into major decisions.",
+      "health": "Take time to relax and recharge. Meditation could be beneficial.",
+      "lucky_number": 5,
+      "lucky_color": "Green"
+    },
+    "gemini": {
+      "general": "Communication is your superpower today. Express yourself clearly in all interactions.",
+      "love": "Intellectual connection deepens with your partner. Share your thoughts openly.",
+      "career": "Networking opportunities arise. Make the most of social interactions.",
+      "health": "Mental stimulation is important. Try puzzles or learn something new.",
+      "lucky_number": 3,
+      "lucky_color": "Yellow"
+    },
+    "cancer": {
+      "general": "Emotional intuition guides you well today. Trust your gut feelings in decision-making.",
+      "love": "Family time strengthens relationships. Plan a cozy evening at home.",
+      "career": "Your nurturing approach helps resolve workplace conflicts.",
+      "health": "Focus on emotional well-being. Journaling might provide clarity.",
+      "lucky_number": 2,
+      "lucky_color": "Silver"
+    },
+    "leo": {
+      "general": "Your natural charisma shines brightly. Leadership opportunities may present themselves.",
+      "love": "Romance is in the air. Plan something special for your loved one.",
+      "career": "Recognition for your efforts is coming. Stay confident and bold.",
+      "health": "High energy day. Channel it into creative or physical activities.",
+      "lucky_number": 1,
+      "lucky_color": "Gold"
+    },
+    "virgo": {
+      "general": "Attention to detail serves you well. Organization brings peace of mind.",
+      "love": "Show care through practical gestures. Actions speak louder than words.",
+      "career": "Your analytical skills solve complex problems. Colleagues seek your advice.",
+      "health": "Maintain your daily routines. Consistency supports overall wellness.",
+      "lucky_number": 6,
+      "lucky_color": "Navy Blue"
+    },
+    "libra": {
+      "general": "Balance and harmony are within reach. Seek middle ground in all situations.",
+      "love": "Partnership thrives through compromise. Listen as much as you speak.",
+      "career": "Diplomatic skills help navigate office politics successfully.",
+      "health": "Balance work and rest. Don't overcommit yourself.",
+      "lucky_number": 9,
+      "lucky_color": "Pink"
+    },
+    "scorpio": {
+      "general": "Intensity and focus help you achieve goals. Your determination is unmatched.",
+      "love": "Deep emotional connections are possible. Vulnerability strengthens bonds.",
+      "career": "Research and investigation lead to breakthroughs. Trust your instincts.",
+      "health": "Release emotional tension through exercise or creative expression.",
+      "lucky_number": 8,
+      "lucky_color": "Maroon"
+    },
+    "sagittarius": {
+      "general": "Adventure calls to you. New experiences broaden your perspective.",
+      "love": "Spontaneity adds excitement to relationships. Try something new together.",
+      "career": "Learning opportunities arise. Expand your knowledge and skills.",
+      "health": "Outdoor activities boost your mood. Get moving in nature.",
+      "lucky_number": 4,
+      "lucky_color": "Purple"
+    },
+    "capricorn": {
+      "general": "Hard work pays off. Your disciplined approach yields tangible results.",
+      "love": "Commitment deepens. Long-term planning strengthens relationships.",
+      "career": "Recognition from superiors is likely. Your professionalism stands out.",
+      "health": "Stick to your wellness routine. Consistency is key.",
+      "lucky_number": 10,
+      "lucky_color": "Brown"
+    },
+    "aquarius": {
+      "general": "Innovation and originality set you apart. Think outside the box.",
+      "love": "Friendship forms the foundation of romance. Enjoy intellectual conversations.",
+      "career": "Your unique ideas gain attention. Don't be afraid to be different.",
+      "health": "Try alternative wellness practices. Experiment with new approaches.",
+      "lucky_number": 11,
+      "lucky_color": "Electric Blue"
+    },
+    "pisces": {
+      "general": "Intuition and creativity flow freely. Artistic pursuits bring joy.",
+      "love": "Emotional depth creates meaningful connections. Share your feelings.",
+      "career": "Compassion in the workplace builds strong teams. Lead with empathy.",
+      "health": "Spiritual practices nurture your soul. Meditation or yoga recommended.",
+      "lucky_number": 12,
+      "lucky_color": "Sea Green"
+    }
+  },
+  "weekly": {
+    "aries": "This week brings momentum to your projects. Monday through Wednesday, focus on initiating new ventures. Midweek favors collaboration. Weekend perfect for personal time and reflection on achievements.",
+    "taurus": "Financial planning pays off this week. Early week meetings bring opportunities. Thursday and Friday focus on relationships. Weekend ideal for home improvements and family time.",
+    "gemini": "Communication flourishes throughout the week. New contacts prove valuable. Wednesday brings creative breakthroughs. Weekend social activities are especially rewarding.",
+    "cancer": "Emotional clarity improves daily. Monday sets positive tone. Midweek professional advancement likely. Weekend focus on self-care and intimate relationships.",
+    "leo": "Leadership opportunities arise early week. Creative projects gain recognition Wednesday through Friday. Weekend brings romantic possibilities and celebration.",
+    "virgo": "Organization brings success this week. Monday and Tuesday for detailed work. Midweek networking important. Weekend perfect for relaxation and hobbies.",
+    "libra": "Partnership focus throughout the week. Early week negotiations favorable. Thursday and Friday bring social invitations. Weekend harmonious and balanced.",
+    "scorpio": "Intensity serves you well this week. Monday brings clarity. Midweek perfect for deep work. Weekend emotional connections strengthen.",
+    "sagittarius": "Adventure and learning dominate the week. Early travel or study opportunities. Midweek expansion in career. Weekend outdoor activities recommended.",
+    "capricorn": "Professional progress steady all week. Monday sets ambitious goals. Wednesday and Thursday bring recognition. Weekend family obligations and rest.",
+    "aquarius": "Innovation peaks this week. Early week brainstorming sessions productive. Midweek networking crucial. Weekend for friendship and social causes.",
+    "pisces": "Creative flow strong throughout. Monday and Tuesday artistic pursuits. Midweek spiritual growth. Weekend romantic and dreamy atmosphere."
+  },
+  "monthly": {
+    "aries": "March brings dynamic energy and new beginnings. First half focuses on career advancement with potential promotion or recognition. Midmonth, relationships require attention - communicate openly. Financial improvements noted after the 20th. Health remains good with proper exercise routine.",
+    "taurus": "April emphasizes stability and growth. Financial planning early month yields results. New romantic interest possible around the 15th. Career steady with gradual progress. Focus on saving and investments. Health good but watch diet.",
+    "gemini": "May brings intellectual stimulation and opportunities. First week perfect for starting courses or projects. Communication breakthroughs midmonth. Romance flourishes after the 20th. Career networking opens doors. Maintain mental health balance.",
+    "cancer": "June focuses on emotional growth and home life. Family matters prominent first half. Career recognition comes midmonth. Romance deepens for committed relationships. Financial stability improves. Self-care essential for well-being.",
+    "leo": "July highlights your strengths and creativity. Leadership roles expand early month. Romance passionate around the 10th-15th. Career projects succeed with your enthusiasm. Financial gains through creative work. Energy levels high.",
+    "virgo": "August brings organization and success. Professional achievements notable first half. Health improvements from routine changes. Romance blossoms after the 20th through practical connection. Finances stable with careful planning.",
+    "libra": "September emphasizes relationships and balance. Partnership decisions early month. Career collaborations beneficial midmonth. Social life active and fulfilling. Financial gains through partnerships. Maintain work-life balance.",
+    "scorpio": "October deepens transformation and insight. Career breakthroughs first two weeks. Romance intense around the 15th. Financial investments show promise. Health benefits from emotional release. Power month for manifestation.",
+    "sagittarius": "November expands horizons and knowledge. Travel or education opportunities early month. Career advancement through learning midmonth. Romance adventurous and exciting. Financial growth through expansion. High energy throughout.",
+    "capricorn": "December rewards discipline and hard work. Professional recognition early month. Career goals achieved before year-end. Romance serious and committed. Financial planning sets up next year. Rest and recuperate end of month.",
+    "aquarius": "January emphasizes innovation and community. New projects gain momentum early month. Friendships turn romantic around midmonth. Career breakthroughs through unique ideas. Financial improvements from technology. Social life active.",
+    "pisces": "February enhances intuition and creativity. Artistic pursuits flourish first half. Romance deeply emotional midmonth. Career benefits from compassionate approach. Financial situation stabilizes. Spiritual practices bring peace."
+  },
+  "yearly": {
+    "aries": "2026 is a year of bold initiatives and personal growth. Career advancement likely in Q2. New relationships form around summer. Financial success through entrepreneurial ventures. Focus on health in autumn. Year ends with achievement and recognition.",
+    "taurus": "Steady progress defines your 2026. Financial stability strengthens by midyear. Relationships deepen and commitments made. Career advancement through persistence. Property or investment gains likely. Health maintenance routine pays off throughout year.",
+    "gemini": "Communication and learning dominate 2026. Multiple opportunities for growth. Career changes possible Q2-Q3. Romance exciting with variety. Financial improvements through networking. Mental stimulation and travel throughout year.",
+    "cancer": "2026 focuses on home and emotional security. Major family changes or moves possible. Career recognition midyear. Romance deepens into commitment. Financial growth through property. Emotional healing journey throughout year.",
+    "leo": "Creative year full of self-expression. Career leadership roles expand. Romance passionate with summer highlight. Financial gains through creative work. Health excellent with active lifestyle. Recognition and celebration year-end.",
+    "virgo": "2026 rewards analysis and service. Professional efficiency recognized Q2. Health improvements from lifestyle changes. Romance through practical connection. Financial planning yields significant results. Organized approach brings success throughout.",
+    "libra": "Partnerships define your 2026. Business or personal unions formed Q1-Q2. Career collaborations very successful. Romance balanced and harmonious. Financial gains through partnerships. Social life fulfilling all year.",
+    "scorpio": "Transformation year with deep changes. Career power increases significantly. Romance intensely meaningful midyear. Financial investments mature well. Personal growth through challenges. Powerful manifestation throughout 2026.",
+    "sagittarius": "Expansion and adventure characterize 2026. Travel and learning abundant. Career growth through education. Romance adventurous and free. Financial prosperity through expansion. Philosophical insights deepen throughout year.",
+    "capricorn": "Achievement year with long-term goals realized. Career peak midyear with recognition. Romance becomes serious commitment. Financial security strengthens significantly. Health stable with discipline. Professional reputation grows throughout.",
+    "aquarius": "Innovation and community focus 2026. Career breakthroughs through unique ideas. Romance unconventional and exciting. Financial gains through technology. Social causes important. Friendship and independence balanced throughout.",
+    "pisces": "Spiritual and creative year ahead. Artistic talents flourish professionally. Romance deeply emotional and karmic. Financial intuition guides well. Healing work important throughout. Dreams manifest toward year-end."
+  }
+}

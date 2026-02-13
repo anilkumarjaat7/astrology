@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "location": "Mumbai, India",
+    "rating": 5,
+    "comment": "The Kundli predictions were incredibly accurate! I was amazed by the level of detail and how much it resonated with my life. Highly recommended for anyone seeking guidance."
+  },
+  {
+    "id": 2,
+    "name": "Rahul Verma",
+    "location": "Delhi, India",
+    "rating": 5,
+    "comment": "Used the Kundli matching service before my marriage. The compatibility report was detailed and helped us understand each other better. Very satisfied with the service!"
+  },
+  {
+    "id": 3,
+    "name": "Anjali Patel",
+    "location": "Bangalore, India",
+    "rating": 5,
+    "comment": "The daily horoscope is spot on! I check it every morning and it helps me prepare for the day ahead. The interface is user-friendly and the predictions are insightful."
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "date": "February 13, 2026",
+  "tithi": "Chaturthi",
+  "paksha": "Shukla Paksha",
+  "nakshatra": "Rohini",
+  "yoga": "Vishkambha",
+  "karana": "Bava",
+  "sunrise": "06:45 AM",
+  "sunset": "06:20 PM",
+  "moonrise": "09:30 AM",
+  "moonset": "10:15 PM",
+  "rahu_kaal": {
+    "start": "03:00 PM",
+    "end": "04:30 PM"
+  },
+  "auspicious_time": [
+    {
+      "period": "Morning",
+      "time": "07:00 AM - 09:00 AM",
+      "description": "Good for new beginnings and important work"
+    },
+    {
+      "period": "Afternoon",
+      "time": "01:00 PM - 02:30 PM",
+      "description": "Suitable for business meetings and financial matters"
+    }
+  ],
+  "inauspicious_time": [
+    {
+      "period": "Rahu Kaal",
+      "time": "03:00 PM - 04:30 PM",
+      "description": "Avoid starting new ventures"
+    }
+  ],
+  "festival": "No major festival today",
+  "special_notes": "Today is favorable for education, learning, and creative pursuits. Rohini Nakshatra brings stability and growth."
+}

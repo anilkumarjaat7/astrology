@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Aries",
+    "symbol": "♈",
+    "dateRange": "Mar 21 - Apr 19",
+    "element": "Fire",
+    "description": "Bold, adventurous, and energetic. Natural leaders with a pioneering spirit."
+  },
+  {
+    "id": 2,
+    "name": "Taurus",
+    "symbol": "♉",
+    "dateRange": "Apr 20 - May 20",
+    "element": "Earth",
+    "description": "Reliable, patient, and devoted. Value stability and material comfort."
+  },
+  {
+    "id": 3,
+    "name": "Gemini",
+    "symbol": "♊",
+    "dateRange": "May 21 - Jun 20",
+    "element": "Air",
+    "description": "Curious, adaptable, and communicative. Quick-witted with diverse interests."
+  },
+  {
+    "id": 4,
+    "name": "Cancer",
+    "symbol": "♋",
+    "dateRange": "Jun 21 - Jul 22",
+    "element": "Water",
+    "description": "Nurturing, intuitive, and emotional. Deeply connected to home and family."
+  },
+  {
+    "id": 5,
+    "name": "Leo",
+    "symbol": "♌",
+    "dateRange": "Jul 23 - Aug 22",
+    "element": "Fire",
+    "description": "Confident, generous, and charismatic. Natural entertainers with big hearts."
+  },
+  {
+    "id": 6,
+    "name": "Virgo",
+    "symbol": "♍",
+    "dateRange": "Aug 23 - Sep 22",
+    "element": "Earth",
+    "description": "Analytical, practical, and detail-oriented. Perfectionists with helpful nature."
+  },
+  {
+    "id": 7,
+    "name": "Libra",
+    "symbol": "♎",
+    "dateRange": "Sep 23 - Oct 22",
+    "element": "Air",
+    "description": "Diplomatic, fair-minded, and social. Seek harmony and balance in life."
+  },
+  {
+    "id": 8,
+    "name": "Scorpio",
+    "symbol": "♏",
+    "dateRange": "Oct 23 - Nov 21",
+    "element": "Water",
+    "description": "Passionate, resourceful, and determined. Intense with powerful emotions."
+  },
+  {
+    "id": 9,
+    "name": "Sagittarius",
+    "symbol": "♐",
+    "dateRange": "Nov 22 - Dec 21",
+    "element": "Fire",
+    "description": "Optimistic, freedom-loving, and philosophical. Adventure seekers with humor."
+  },
+  {
+    "id": 10,
+    "name": "Capricorn",
+    "symbol": "♑",
+    "dateRange": "Dec 22 - Jan 19",
+    "element": "Earth",
+    "description": "Ambitious, disciplined, and responsible. Goal-oriented with strong work ethic."
+  },
+  {
+    "id": 11,
+    "name": "Aquarius",
+    "symbol": "♒",
+    "dateRange": "Jan 20 - Feb 18",
+    "element": "Air",
+    "description": "Independent, innovative, and humanitarian. Visionaries with unique perspectives."
+  },
+  {
+    "id": 12,
+    "name": "Pisces",
+    "symbol": "♓",
+    "dateRange": "Feb 19 - Mar 20",
+    "element": "Water",
+    "description": "Compassionate, artistic, and intuitive. Dreamers with deep emotional understanding."
+  }
+]
